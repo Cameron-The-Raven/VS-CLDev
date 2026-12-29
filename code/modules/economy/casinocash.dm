@@ -9,7 +9,7 @@
 	icon_state ="chipmachine"
 	anchored = 1
 
-/obj/machinery/chipmachine/attackby(obj/item/I as obj, mob/user as mob)
+/obj/machinery/chipmachine/attackby(obj/item/I, mob/user)
 	if(istype(I,/obj/item/spacecash) && (I:worth >= 5))
 		//consume the money
 		if(prob(50))
@@ -52,12 +52,19 @@
 	access = ACCESS_CRATE_CASH
 	var/worth = 0
 
-/obj/item/spacecasinocash/attackby(obj/item/W as obj, mob/user as mob)
+/obj/item/spacecasinocash/attackby(obj/item/W, mob/user)
+	if(isgripper(W))
+		var/obj/item/gripper/G = W
+		G.consolidate_casino_chips(src, user)
+		if(QDELETED(src))
+			return TRUE
 	if(istype(W, /obj/item/spacecasinocash))
 
 		var/obj/item/spacecasinocash/SC = W
 
-		SC.adjust_worth(src.worth)
+		if(isnull(SC.adjust_worth(src.worth)))
+			return
+
 		if(ishuman(user))
 			var/mob/living/carbon/human/h_user = user
 
@@ -96,14 +103,16 @@
 	src.desc = "They are worth [worth] casino credits."
 
 /obj/item/spacecasinocash/proc/adjust_worth(adjust_worth = 0, update = 1)
+	if(worth == 0 || adjust_worth == 0)
+		return null
 	worth += adjust_worth
 	if(worth > 0)
 		if(update)
 			update_icon()
 		return worth
-	else
-		qdel(src)
-		return 0
+
+	qdel(src)
+	return 0
 
 /obj/item/spacecasinocash/proc/set_worth(new_worth = 0, update = 1)
 	worth = max(0, new_worth)
@@ -115,8 +124,11 @@
 	. = ..(user)
 	if(.)
 		return TRUE
-	var/amount = tgui_input_number(user, "How much credits worth of chips do you want to take? (0 to [src.worth])", "Take chips", 20, src.worth)
-	if(!src || QDELETED(src))
+
+	if(worth <= 0)
+		return
+	var/amount = tgui_input_number(user, "How much credits worth of chips do you want to take? (0 to [src.worth])", "Take chips", min(src.worth, 20), src.worth)
+	if(QDELETED(src))
 		return
 	amount = round(CLAMP(amount, 0, src.worth))
 
@@ -176,12 +188,12 @@
 	desc = "It's worth 1000 credits."
 	worth = 1000
 
-/proc/spawn_casinochips(sum, spawnloc, mob/living/carbon/human/human_user as mob)
+/proc/spawn_casinochips(sum, spawnloc, mob/user)
 	var/obj/item/spacecasinocash/SC = new (spawnloc)
 
 	SC.set_worth(sum, TRUE)
-	if (ishuman(human_user) && !human_user.get_active_hand())
-		human_user.put_in_hands(SC)
+	if (ishuman(user) && !user.get_active_hand())
+		user.put_in_hands(SC)
 	return
 
 /obj/item/casino_platinum_chip
@@ -233,12 +245,18 @@
 	access = ACCESS_CRATE_CASH
 	var/worth = 0
 
-/obj/item/spacecasinocash_fake/attackby(obj/item/W as obj, mob/user as mob)
+/obj/item/spacecasinocash_fake/attackby(obj/item/W, mob/user)
+	if(isgripper(W))
+		var/obj/item/gripper/G = W
+		G.consolidate_fake_casino_chips(src, user)
+		if(QDELETED(src))
+			return TRUE
 	if(istype(W, /obj/item/spacecasinocash_fake))
 
 		var/obj/item/spacecasinocash_fake/SC = W
 
-		SC.adjust_worth(src.worth)
+		if(isnull(SC.adjust_worth(src.worth)))
+			return
 		if(ishuman(user))
 			var/mob/living/carbon/human/h_user = user
 
@@ -277,14 +295,16 @@
 	src.desc = "They are worth [worth] replica casino credits."
 
 /obj/item/spacecasinocash_fake/proc/adjust_worth(adjust_worth = 0, update = 1)
+	if(worth == 0 || adjust_worth == 0)
+		return null
 	worth += adjust_worth
 	if(worth > 0)
 		if(update)
 			update_icon()
 		return worth
-	else
-		qdel(src)
-		return 0
+
+	qdel(src)
+	return 0
 
 /obj/item/spacecasinocash_fake/proc/set_worth(new_worth = 0, update = 1)
 	worth = max(0, new_worth)
@@ -296,8 +316,11 @@
 	. = ..(user)
 	if(.)
 		return TRUE
-	var/amount = tgui_input_number(user, "How much credits worth of chips do you want to take? (0 to [src.worth])", "Take chips", 20, src.worth)
-	if(!src || QDELETED(src))
+
+	if(worth <= 0)
+		return
+	var/amount = tgui_input_number(user, "How much credits worth of chips do you want to take? (0 to [src.worth])", "Take chips", min(src.worth, 20), src.worth)
+	if(QDELETED(src))
 		return
 	amount = round(CLAMP(amount, 0, src.worth))
 

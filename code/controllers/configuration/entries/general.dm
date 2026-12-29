@@ -189,7 +189,7 @@
 /datum/config_entry/flag/allow_holidays/ValidateAndSet()
 	. = ..()
 	if(.)
-		GLOB.Holiday = config_entry_value
+		GLOB.holidays = config_entry_value
 
 /datum/config_entry/number/minute_topic_limit
 	config_entry_value = 250
@@ -831,3 +831,6 @@
 
 /// log vore interactions
 /datum/config_entry/flag/log_vore
+
+/// If mechs can trample people laying down.
+/datum/config_entry/flag/allow_mech_trample

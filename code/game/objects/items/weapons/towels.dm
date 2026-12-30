@@ -10,16 +10,7 @@
 	desc = "A soft cotton towel."
 	drop_sound = 'sound/items/drop/cloth.ogg'
 	pickup_sound = 'sound/items/pickup/cloth.ogg'
-
-/obj/item/towel/equipped(M, slot)
-	..()
-	switch(slot)
-		if(slot_head)
-			sprite_sheets = list(SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi')
-		if(slot_wear_suit)
-			sprite_sheets = list(SPECIES_TESHARI = 'icons/inventory/suit/mob_teshari.dmi')
-		if(slot_belt)
-			sprite_sheets = list(SPECIES_TESHARI = 'icons/inventory/belt/mob_teshari.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 
 /obj/item/towel/attack_self(mob/living/user)
 	. = ..(user)

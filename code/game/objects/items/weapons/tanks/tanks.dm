@@ -5,9 +5,7 @@ GLOBAL_LIST_EMPTY(tank_gauge_cache)
 /obj/item/tank
 	name = "tank"
 	icon = 'icons/obj/tank.dmi'
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/back/mob_teshari.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	drop_sound = 'sound/items/drop/gascan.ogg'
 	pickup_sound = 'sound/items/pickup/gascan.ogg'
 

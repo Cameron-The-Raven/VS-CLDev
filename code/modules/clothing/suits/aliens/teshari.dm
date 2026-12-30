@@ -270,7 +270,7 @@
 	icon = 'icons/inventory/suit/item_teshari.dmi'
 	default_worn_icon = 'icons/inventory/suit/mob_teshari.dmi'
 	icon_state = "tesh_hood_bo"
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 	item_state_slots = list(slot_r_hand_str = "tesh_hood_bo", slot_l_hand_str = "tesh_hood_bo")
 	flags_inv = BLOCKHAIR
 	body_parts_covered = HEAD

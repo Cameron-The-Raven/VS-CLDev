@@ -15,15 +15,7 @@
 	armor = list(melee = 0, bullet = 0, laser = 0,energy = 0, bomb = 0, bio = 50, rad = 0)
 
 /obj/item/clothing/head/radiation
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/head/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/head/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST
 
 /obj/item/clothing/suit/radiation
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/suit/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/suit/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/suit/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST

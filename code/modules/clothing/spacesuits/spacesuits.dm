@@ -93,12 +93,11 @@
 	var/list/supporting_limbs //If not-null, automatically splints breaks. Checked when removing the suit.
 	resistance_flags = FIRE_PROOF | ACID_PROOF
 
-//VOREStation edit start - use the specially refitted sprites by KBraid. Done this way to avoid breaking subtypes.
+// Use the specially refitted sprites by KBraid. Done this way to avoid breaking subtypes.
 /obj/item/clothing/suit/space/Initialize(mapload)
 	. = ..()
 	if(type == /obj/item/clothing/suit/space)
-		LAZYSET(sprite_sheets, SPECIES_TESHARI, 'icons/inventory/suit/mob_teshari.dmi')
-//VOREStation edit end.
+		worn_spritesheet_species_flags = SPECIES_TESHARI
 
 /obj/item/clothing/suit/space/equipped(mob/M)
 	check_limb_support(M)

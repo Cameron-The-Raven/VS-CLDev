@@ -533,7 +533,7 @@
 	pickup_sound = 'sound/items/pickup/accessory.ogg'
 	breakouttime = 30
 	use_time = 60
-	sprite_sheets = list(SPECIES_TESHARI = 'icons/mob/species/teshari/handcuffs.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 
 /obj/item/handcuffs/legcuffs/fake
 	name = "plastic legcuffs"
@@ -898,7 +898,7 @@
 	body_parts_covered = 0
 	equip_sound = null
 
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 
 	item_state = "golem"  //This is dumb and hacky but was here when I got here.
 	worn_state = "golem"  //It's basically just a coincidentally black iconstate in the file.

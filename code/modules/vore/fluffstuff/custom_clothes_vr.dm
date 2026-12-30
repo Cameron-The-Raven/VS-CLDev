@@ -1685,7 +1685,7 @@ Departamental Swimsuits, for general use
 	icon_state = "latex_clothes"
 	default_worn_icon = 'icons/vore/custom_clothes_mob.dmi'
 	color = COLOR_NAVY
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 
 //SweetBlueSylveon:Pip Shyner
 /obj/item/clothing/accessory/poncho/roles/cloak/hop/fluff/pip

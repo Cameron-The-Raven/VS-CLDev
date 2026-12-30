@@ -11,10 +11,7 @@
 	equip_sound = 'sound/items/toolbelt_equip.ogg'
 	drop_sound = 'sound/items/drop/toolbelt.ogg'
 	pickup_sound = 'sound/items/pickup/toolbelt.ogg'
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/belt/mob_teshari.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/belt/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_WEREBEAST
 
 	var/show_above_suit = 0
 

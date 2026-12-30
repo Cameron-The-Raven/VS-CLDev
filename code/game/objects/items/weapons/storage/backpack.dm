@@ -7,10 +7,7 @@
 	desc = "You wear this on your back and put items into it."
 	icon = 'icons/inventory/back/item.dmi'
 	icon_state = "backpack"
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/back/mob_teshari.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/back/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_WEREBEAST
 	w_class = ITEMSIZE_LARGE
 	slot_flags = SLOT_BACK
 	max_w_class = ITEMSIZE_LARGE

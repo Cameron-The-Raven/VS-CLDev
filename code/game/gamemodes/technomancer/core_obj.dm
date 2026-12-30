@@ -8,9 +8,7 @@
 	w_class = ITEMSIZE_HUGE
 	slot_flags = SLOT_BACK
 	unacidable = TRUE
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/back/mob_teshari.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	var/energy = 10000
 	var/max_energy = 10000
 	var/regen_rate = 50				// 200 seconds to full

@@ -1,13 +1,13 @@
 /obj/item/clothing/mask/breath/transparent
 	name = "transparent breath mask"
 	item_state = "golem"  //This is dumb and hacky but was here when I got here.
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 
 /obj/item/clothing/mask/altevian_breath
 	name = "Spacer Tuned Mask"
 	desc = "A mask designed for long-term use in areas where breathing comes at a premium."
 	icon_state = "altevian-mask"
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 	item_state_slots = list(slot_r_hand_str = "breath", slot_l_hand_str = "breath")
 	item_flags = AIRTIGHT|FLEXIBLEMATERIAL
 	body_parts_covered = FACE

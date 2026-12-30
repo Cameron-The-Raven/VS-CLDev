@@ -24,8 +24,7 @@ GLOBAL_LIST_EMPTY(suit_cycler_emagged)
 	helmet.icon_state = tmp.icon_state
 	helmet.item_state = tmp.item_state
 	helmet.item_state_slots = tmp.item_state_slots?.Copy()
-	helmet.sprite_sheets = tmp.sprite_sheets?.Copy()
-	helmet.sprite_sheets_obj = tmp.sprite_sheets_obj?.Copy()
+	helmet.worn_spritesheet_species_flags = tmp.worn_spritesheet_species_flags
 	helmet.default_worn_icon = tmp.default_worn_icon
 
 /datum/suit_cycler_choice/department/proc/can_refit_suit(obj/item/clothing/suit/space/suit)
@@ -39,8 +38,7 @@ GLOBAL_LIST_EMPTY(suit_cycler_emagged)
 	suit.icon_state = tmp.icon_state
 	suit.item_state = tmp.item_state
 	suit.item_state_slots = tmp.item_state_slots?.Copy()
-	suit.sprite_sheets = tmp.sprite_sheets?.Copy()
-	suit.sprite_sheets_obj = tmp.sprite_sheets_obj?.Copy()
+	suit.worn_spritesheet_species_flags = tmp.worn_spritesheet_species_flags
 	suit.default_worn_icon = tmp.default_worn_icon
 
 // Ye olde 'noop' choice for refits

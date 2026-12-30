@@ -18,7 +18,7 @@
 	var/cuff_sound = 'sound/weapons/handcuffs.ogg'
 	var/cuff_type = "handcuffs"
 	var/use_time = 30
-	sprite_sheets = list(SPECIES_TESHARI = 'icons/mob/species/teshari/handcuffs.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 
 /obj/item/handcuffs/get_worn_icon_state(slot_name)
 	if(slot_name == slot_handcuffed_str)
@@ -210,7 +210,6 @@
 	icon_state = "legcuff"
 	breakouttime = 300	//Deciseconds = 30s = 0.5 minute
 	cuff_type = "legcuffs"
-	sprite_sheets = list(SPECIES_TESHARI = 'icons/mob/species/teshari/handcuffs.dmi')
 	elastic = 0
 	cuff_sound = 'sound/weapons/handcuffs.ogg' //This shold work for now.
 

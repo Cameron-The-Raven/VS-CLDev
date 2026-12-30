@@ -4,9 +4,7 @@
 	icon_state = "generic-nt"
 	item_state = "card-id"
 
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/mob/species/teshari/id.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 
 	var/access = list()
 	var/registered_name = "Unknown" // The name registered_name on the card

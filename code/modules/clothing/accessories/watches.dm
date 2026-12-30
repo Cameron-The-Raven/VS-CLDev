@@ -11,10 +11,7 @@
 		slot_l_hand_str = 'icons/mob/items/lefthand_gloves.dmi',
 		slot_r_hand_str = 'icons/mob/items/righthand_gloves.dmi',
 		)
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/hands/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/hands/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX
 
 /obj/item/clothing/accessory/watch/examine(mob/user)
 	. = ..()

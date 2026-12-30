@@ -11,7 +11,7 @@
 	body_parts_covered = 0
 	equip_sound = null
 
-	sprite_sheets = null
+	worn_spritesheet_species_flags = SPRITESHEET_NONE
 
 	item_state = "golem"  //This is dumb and hacky but was here when I got here.
 	worn_state = "golem"  //It's basically just a coincidentally black iconstate in the file.

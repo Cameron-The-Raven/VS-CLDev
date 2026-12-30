@@ -62,10 +62,7 @@
 	body_parts_covered = HEAD|FACE|EYES
 	min_cold_protection_temperature = SPACE_HELMET_MIN_COLD_PROTECTION_TEMPERATURE
 	flash_protection = FLASH_PROTECTION_MODERATE
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi',
-		SPECIES_UNATHI = 'icons/inventory/head/mob_unathi.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN | SPRITESHEET_UNATHI
 
 /obj/item/clothing/head/hardhat/firefighter/atmos
 	name = "atmospheric firefighter helmet"
@@ -107,23 +104,17 @@
 /obj/item/clothing/head/hardhat/firefighter/old
 	name = "classic firefighter helmet"
 	icon_state = "helmet_firefighter_old"
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN
 
 /obj/item/clothing/head/hardhat/firefighter/atmos/old
 	name = "classic atmospheric firefighter helmet"
 	icon_state = "atmos_fire_old"
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN
 
 /obj/item/clothing/head/hardhat/firefighter/chief/old
 	name = "classic chief firefighter helmet"
 	icon_state = "helmet_firefighter_ce_old"
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN
 
 /*
  * Ranger Hats

@@ -9,9 +9,7 @@
 	name = "hairnet"
 	desc = "A hairnet used to keep the hair out of the way and out of the food."
 	icon_state = "hairnet"
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN
 
 //Captain
 /obj/item/clothing/head/caphat

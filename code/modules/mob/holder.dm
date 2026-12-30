@@ -8,11 +8,7 @@
 	center_of_mass_y = 0
 	slot_flags = SLOT_HEAD | SLOT_HOLSTER
 	show_messages = 1
-
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/head/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX
 
 	item_icons = list(
 		slot_l_hand_str = 'icons/mob/items/lefthand_holder.dmi',

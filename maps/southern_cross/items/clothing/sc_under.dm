@@ -7,9 +7,7 @@
 	worn_state = "pilot1"
 	item_icons = list(slot_w_uniform_str = 'maps/southern_cross/icons/mob/sc_under.dmi')
 	icon = 'maps/southern_cross/icons/obj/sc_uniforms.dmi'
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'maps/southern_cross/icons/mob/species/teshari/sc_uniform.dmi'
-	)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	starting_accessories = list(/obj/item/clothing/accessory/storage/webbing/pilot1)
 
 /obj/item/clothing/under/rank/pilot1/no_webbing
@@ -24,9 +22,7 @@
 	rolled_sleeves = 0
 	item_icons = list(slot_w_uniform_str = 'maps/southern_cross/icons/mob/sc_under.dmi')
 	icon = 'maps/southern_cross/icons/obj/sc_uniforms.dmi'
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'maps/southern_cross/icons/mob/species/teshari/sc_uniform.dmi'
-	)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	starting_accessories = list(/obj/item/clothing/accessory/storage/webbing/pilot2)
 
 /obj/item/clothing/under/rank/pilot2/no_webbing

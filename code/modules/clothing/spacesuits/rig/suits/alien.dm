@@ -67,9 +67,7 @@
 /obj/item/clothing/shoes/magboots/rig/vox
 	name = "talons"
 	species_restricted = list(SPECIES_VOX)
-	sprite_sheets = list(
-		SPECIES_VOX = 'icons/inventory/feet/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_VOX
 
 /obj/item/clothing/suit/space/rig/vox
 	species_restricted = list(SPECIES_VOX)
@@ -78,9 +76,7 @@
 	name = DEVELOPER_WARNING_NAME
 	siemens_coefficient = 0
 	species_restricted = list(SPECIES_VOX)
-	sprite_sheets = list(
-		SPECIES_VOX = 'icons/inventory/hands/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_VOX
 
 /obj/item/rig/vox/carapace
 	name = "dense alien control module"

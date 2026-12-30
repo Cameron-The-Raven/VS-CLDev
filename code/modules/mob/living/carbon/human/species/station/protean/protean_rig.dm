@@ -234,13 +234,8 @@
 	can_breach = 0
 	species_restricted = list(SPECIES_PROTEAN, SPECIES_HUMAN, SPECIES_SKRELL, SPECIES_TAJARAN, SPECIES_UNATHI, SPECIES_NEVREAN, SPECIES_AKULA, SPECIES_SERGAL, SPECIES_ZORREN_HIGH, SPECIES_VULPKANIN, SPECIES_PROMETHEAN, SPECIES_XENOHYBRID, SPECIES_VOX, SPECIES_TESHARI, SPECIES_VASILISSAN, SPECIES_XENOMORPH_HYBRID, SPECIES_SHADEKIN, SPECIES_SHADEKIN_CREW)
 	allowed = list(POCKET_GENERIC, POCKET_EMERGENCY, POCKET_ALL_TANKS, POCKET_SUIT_REGULATORS, POCKET_EXPLO, /obj/item/storage/backpack)
-	sprite_sheets = list(
-		SPECIES_TESHARI 		 = 'icons/mob/species/teshari/suit.dmi',
-		SPECIES_VOX				 = 'icons/mob/species/vox/suit.dmi',
-		SPECIES_XENOMORPH_HYBRID = 'icons/mob/species/xenomorph_hybrid/suit.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_XENOHYBRID
 
-	sprite_sheets_obj = list()
 	icon = 'icons/inventory/suit/item.dmi'
 	default_worn_icon = 'icons/mob/spacesuit.dmi'
 	icon_state = "nanomachine_rig"

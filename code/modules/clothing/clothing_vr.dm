@@ -23,10 +23,7 @@
 		..()
 
 /obj/item/clothing/gloves
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/hands/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/hands/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/hands/mob_werebeast.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST
 
 /obj/item/clothing/relaymove(mob/living/user,direction)
 
@@ -57,7 +54,4 @@
 		to_chat(user, span_red("You throw yourself against the inside of \the [src]!"))
 
 /obj/item/clothing/head
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/head/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/head/mob_werebeast.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST

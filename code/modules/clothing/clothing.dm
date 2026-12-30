@@ -212,10 +212,7 @@
 	w_class = ITEMSIZE_TINY
 	throwforce = 2
 	slot_flags = SLOT_EARS
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/ears/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/ears/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/ears/mob_werebeast.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_XENOHYBRID
 
 /obj/item/clothing/ears/attack_hand(mob/user as mob)
 	if (!user) return
@@ -318,10 +315,7 @@
 	body_parts_covered = HANDS
 	slot_flags = SLOT_GLOVES
 	attack_verb = list("challenged")
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/hands/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/hands/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX
 	drop_sound = 'sound/items/drop/gloves.ogg'
 	pickup_sound = 'sound/items/pickup/gloves.ogg'
 
@@ -492,10 +486,7 @@
 	var/light_overlay = "helmet_light"
 	var/image/helmet_light
 
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/head/mob_vox.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX
 	drop_sound = 'sound/items/drop/hat.ogg'
 	pickup_sound = 'sound/items/pickup/hat.ogg'
 	helmet_handling = TRUE
@@ -604,21 +595,7 @@
 	item_icons = list(
 		slot_wear_mask_str = 'icons/inventory/face/mob.dmi'
 		)
-	sprite_sheets = list(
-		SPECIES_TESHARI		= 'icons/inventory/face/mob_teshari.dmi',
-		SPECIES_VOX 		= 'icons/inventory/face/mob_vox.dmi',
-		SPECIES_TAJARAN 	= 'icons/inventory/face/mob_tajaran.dmi',
-		SPECIES_UNATHI 		= 'icons/inventory/face/mob_unathi.dmi',
-		SPECIES_SERGAL 		= 'icons/inventory/face/mob_sergal.dmi',
-		SPECIES_NEVREAN 	= 'icons/inventory/face/mob_nevrean.dmi',
-		SPECIES_ZORREN_HIGH	= 'icons/inventory/face/mob_fox.dmi',
-		SPECIES_ZORREN_FLAT = 'icons/inventory/face/mob_fennec.dmi',
-		SPECIES_AKULA 		= 'icons/inventory/face/mob_akula.dmi',
-		SPECIES_VULPKANIN 	= 'icons/inventory/face/mob_vulpkanin.dmi',
-		SPECIES_XENOCHIMERA	= 'icons/inventory/face/mob_tajaran.dmi',
-		SPECIES_WEREBEAST	= 'icons/inventory/face/mob_werebeast.dmi'
-		)
-
+	worn_spritesheet_species_flags = ALL
 	var/voicechange = 0
 	var/list/say_messages
 	var/list/say_verbs
@@ -674,11 +651,7 @@
 	force = 2
 	var/overshoes = 0
 	species_restricted = list("exclude",SPECIES_TESHARI, SPECIES_VOX)
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/feet/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/feet/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/feet/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST
 	drop_sound = 'sound/items/drop/shoes.ogg'
 	pickup_sound = 'sound/items/pickup/shoes.ogg'
 
@@ -968,12 +941,7 @@
 	preserve_item = 1
 	equip_sound = 'sound/items/jumpsuit_equip.ogg'
 
-
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/suit/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/suit/mob_vox.dmi'
-		)
-
+	worn_spritesheet_species_flags = (SPRITESHEET_TESHARI | SPRITESHEET_VOX)
 	valid_accessory_slots = (ACCESSORY_SLOT_OVER | ACCESSORY_SLOT_ARMBAND)
 	restricted_accessory_slots = (ACCESSORY_SLOT_ARMBAND)
 
@@ -1132,11 +1100,7 @@
 	var/rolled_down_icon_override = TRUE
 	var/rolled_sleeves = -1 //0 = unrolled, 1 = rolled, -1 = cannot be toggled
 	var/rolled_sleeves_icon_override = TRUE
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/uniform/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/uniform/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/uniform/mob_werebeast.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST
 
 	//convenience var for defining the icon state for the overlay used when the clothing is worn.
 	//Also used by rolling/unrolling.

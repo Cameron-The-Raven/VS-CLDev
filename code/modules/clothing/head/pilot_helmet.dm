@@ -5,9 +5,7 @@
 	desc = "Standard pilot gear. Protects the head from impacts."
 	icon_state = "pilot_helmet1"
 	item_icons = list(slot_head_str = 'icons/mob/pilot_helmet.dmi')
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	flags = THICKMATERIAL
 	armor = list(melee = 20, bullet = 10, laser = 10, energy = 5, bomb = 10, bio = 0, rad = 0)
 	flags_inv = HIDEEARS

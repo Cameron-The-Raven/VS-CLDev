@@ -1,4 +1,2 @@
 /obj/item/clothing/head/cone
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/head/mob_teshari.dmi'
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI

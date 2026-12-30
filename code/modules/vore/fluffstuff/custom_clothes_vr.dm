@@ -1477,10 +1477,7 @@ Departamental Swimsuits, for general use
 	icon = 'icons/vore/custom_clothes_item.dmi'
 	icon_state = "latexmaid"
 	default_worn_icon = 'icons/vore/custom_clothes_mob.dmi'
-
-	sprite_sheets = list(
-			SPECIES_TESHARI = 'icons/vore/custom_clothes_tesh_vr.dmi'
-			)
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI
 	body_parts_covered = CHEST
 
 //Aztectornado:Tron inspired Siren outfit

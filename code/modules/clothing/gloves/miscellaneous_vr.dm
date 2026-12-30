@@ -49,10 +49,7 @@
 	permeability_coefficient = 0.05
 	flags = THICKMATERIAL
 	armor = list(melee = 10, bullet = 10, laser = 10, energy = 5, bomb = 0, bio = 30, rad = 30)
-	sprite_sheets = list(
-		SPECIES_TESHARI = 'icons/inventory/hands/mob_teshari.dmi',
-		SPECIES_VOX = 'icons/inventory/hands/mob_vox.dmi',
-		SPECIES_WEREBEAST = 'icons/inventory/hands/mob_werebeast.dmi')
+	worn_spritesheet_species_flags = SPRITESHEET_TESHARI | SPRITESHEET_VOX | SPRITESHEET_WEREBEAST
 
 	heat_protection = HANDS|ARMS
 	cold_protection = HANDS|ARMS

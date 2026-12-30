@@ -174,10 +174,7 @@
 	desc = "An armored helmet capable of being fitted with a multitude of attachments."
 	icon_state = "swathelm"
 	item_state_slots = list(slot_r_hand_str = "swat", slot_l_hand_str = "swat")
-	sprite_sheets = list(
-		SPECIES_TAJARAN = 'icons/inventory/head/mob_tajaran.dmi',
-		SPECIES_UNATHI = 'icons/inventory/head/mob_unathi.dmi',
-		)
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN | SPRITESHEET_UNATHI
 
 	armor = list(melee = 60, bullet = 60, laser = 60, energy = 40, bomb = 40, bio = 0, rad = 0)
 	flags_inv = HIDEEARS|BLOCKHAIR

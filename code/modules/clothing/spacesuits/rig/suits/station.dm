@@ -405,14 +405,12 @@
 /obj/item/clothing/head/helmet/space/rig/zero
 	desc = "A bubble helmet that maximizes the field of view. A state of the art holographic display provides a stream of information."
 	icon_state = "null_rig"
-	sprite_sheets = ALL_VR_SPRITE_SHEETS_HEAD_MOB
-	sprite_sheets_obj = ALL_VR_SPRITE_SHEETS_HEAD_ITEM
+	worn_spritesheet_species_flags = ALL
 	slowdown = 0
 
 /obj/item/clothing/suit/space/rig/zero
 	icon_state = "null_rig"
-	sprite_sheets = ALL_SPRITE_SHEETS_SUIT_MOB
-	sprite_sheets_obj = SPECIES_SPRITE_SHEETS_SUIT_ITEM
+	worn_spritesheet_species_flags = ALL
 	body_parts_covered = CHEST|LEGS|FEET|ARMS|HANDS // like a voidsuit
 	slowdown = 0
 
@@ -452,15 +450,13 @@
 /obj/item/clothing/head/helmet/space/rig/baymed
 	icon_state = "medical_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_VR_SPRITE_SHEETS_HEAD_MOB
-	sprite_sheets_obj = ALL_VR_SPRITE_SHEETS_HEAD_ITEM
+	worn_spritesheet_species_flags = ALL
 	camera_networks = list(NETWORK_MEDICAL)
 
 /obj/item/clothing/suit/space/rig/baymed
 	icon_state = "medical_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_SPRITE_SHEETS_SUIT_MOB
-	sprite_sheets_obj = SPECIES_SPRITE_SHEETS_SUIT_ITEM
+	worn_spritesheet_species_flags = ALL
 
 /obj/item/clothing/shoes/magboots/rig/ce/baymed
 	icon_state = "medical_rig_bay"
@@ -510,15 +506,13 @@
 /obj/item/clothing/head/helmet/space/rig/bayeng
 	icon_state = "engineering_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_VR_SPRITE_SHEETS_HEAD_MOB
-	sprite_sheets_obj = ALL_VR_SPRITE_SHEETS_HEAD_ITEM
+	worn_spritesheet_species_flags = ALL
 	camera_networks = list(NETWORK_ENGINEERING)
 
 /obj/item/clothing/suit/space/rig/bayeng
 	icon_state = "engineering_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_SPRITE_SHEETS_SUIT_MOB
-	sprite_sheets_obj = SPECIES_SPRITE_SHEETS_SUIT_ITEM
+	worn_spritesheet_species_flags = ALL
 
 /obj/item/clothing/shoes/magboots/rig/ce/bayeng
 	icon_state = "engineering_rig_bay"
@@ -567,14 +561,12 @@
 /obj/item/clothing/head/helmet/space/rig/pathfinder
 	icon_state = "pathfinder_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_VR_SPRITE_SHEETS_HEAD_MOB
-	sprite_sheets_obj = ALL_VR_SPRITE_SHEETS_HEAD_ITEM
+	worn_spritesheet_species_flags = ALL
 
 /obj/item/clothing/suit/space/rig/pathfinder
 	icon_state = "pathfinder_rig_bay"
 	item_state = null
-	sprite_sheets = ALL_SPRITE_SHEETS_SUIT_MOB
-	sprite_sheets_obj = SPECIES_SPRITE_SHEETS_SUIT_ITEM
+	worn_spritesheet_species_flags = ALL
 
 /obj/item/clothing/shoes/magboots/rig/pathfinder
 	icon_state = "pathfinder_rig_bay"

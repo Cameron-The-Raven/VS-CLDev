@@ -165,9 +165,10 @@
 	item_state = "erthelmet_j"
 
 /obj/item/clothing/suit/space/void/responseteam
+	worn_spritesheet_species_flags = SPRITESHEET_TAJARAN | SPRITESHEET_SKRELL |
+
+
 	sprite_sheets = list(
-		SPECIES_HUMAN			= 'icons/inventory/suit/mob.dmi',
-		SPECIES_TAJARAN 			= 'icons/inventory/suit/mob_tajaran.dmi',
 		SPECIES_LLEILL 			= 'icons/inventory/suit/mob_tajaran.dmi',
 		SPECIES_SKRELL 			= 'icons/inventory/suit/mob_skrell.dmi',
 		SPECIES_UNATHI 			= 'icons/inventory/suit/mob_unathi.dmi',
